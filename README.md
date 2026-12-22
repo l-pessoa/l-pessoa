@@ -5,7 +5,7 @@
 
 
 <div align="center">
-  <h3>⁕ Technologies Used ⁕</h3>
+  <h3>⁕ Tecnologias ⁕</h3>
   <br>
   <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,nodejs,supabase,postgres,java,git,vercel,vscode,linux" />
 </div>
@@ -14,7 +14,7 @@
  
 <div align="center"> 
 
-  ### ⁕ Contact me ⁕
+  ### ⁕ Contato ⁕
   
   <a href = "mailto:lucasgabrielmacedo70@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   <a href="https://www.linkedin.com/in/lucas-gabriel-pessoa/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
@@ -24,7 +24,7 @@
 
 <div align="center">
 
-### ⁕ Featured Projects ⁕
+### ⁕ Projetos em destaque ⁕
 
 </div>
 
